@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beleza Natural do Paraná</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header id="cabecalho"></header>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#historia">História</a>
+        <a href="#preservacao">Preservação</a>
+    </nav>
+
+    <main id="conteudo">
+        <!-- O JavaScript criará os elementos aqui -->
+    </main>
+
+    <script>
+        // Selecionar o elemento main
+        const main = document.getElementById("conteudo");
+
+        // CRIAR O TÍTULO PRINCIPAL PELO JAVASCRIPT
+        const header = document.getElementById("cabecalho");
+        const titulo = document.createElement("h1");
+        titulo.textContent = "Ilha do Mel - Paraná";
+        header.appendChild(titulo);
+
+        // CRIAR ALGUNS PARÁGRAFOS E SUBTÍTULOS
+        const subtitulo1 = document.createElement("h2");
+        subtitulo1.textContent = "Um paraíso natural no litoral paranaense";
+        main.appendChild(subtitulo1);
+
+        const paragrafo1 = document.createElement("p");
+        paragrafo1.textContent = "Descubra as belezas, a história e a riqueza ambiental de um dos destinos mais encantadores do Paraná.";
+        main.appendChild(paragrafo1);
+
+
+        const subtitulo2 = document.createElement("h2");
+        subtitulo2.textContent = "Conheça a Ilha do Mel";
+        main.appendChild(subtitulo2);
+
+        subtitulo2.id = "inicio";
+
+        const paragrafo2 = document.createElement("p");
+        paragrafo2.textContent = "A Ilha do Mel é um verdadeiro paraíso natural localizado na entrada da Baía de Paranaguá, no litoral do estado do Paraná, e pertence ao município de Paranaguá. Sua gestão é compartilhada entre a União, o Governo do Estado e o Município de Paranaguá, contando com a atuação do Instituto Água e Terra (IAT) e da Unidade de Administração da Ilha do Mel (UNADIM). A estrutura de gestão também inclui o Comitê Gestor da UNADIM e o Conselho Comunitário Consultivo, enquanto a Polícia Militar Ambiental – Força Verde atua na fiscalização e na proteção do meio ambiente. Com suas belas praias, paisagens preservadas, acesso restrito a veículos e atmosfera tranquila, a Ilha do Mel é um dos destinos turísticos mais procurados do litoral paranaense, especialmente por aqueles que buscam contato direto com a natureza.";
+        main.appendChild(paragrafo2);
+
+        const subtitulo3 = document.createElement("h2");
+        subtitulo3.textContent = "A Formação da Ilha";
+        main.appendChild(subtitulo3);
+
+        subtitulo3.id = "historia";
+
+        const paragrafo3 = document.createElement("p");
+        paragrafo3.textContent = "A Ilha do Mel é considerada uma formação geológica relativamente recente, resultado das constantes mudanças no nível do mar ao longo da história da Terra. Há aproximadamente 120 mil anos, durante um período interglacial, o nível do mar estava cerca de 8 metros acima do atual, formando um arquipélago composto pelos morros que hoje fazem parte da ilha. Já entre 21 mil e 18 mil anos atrás, durante uma grande glaciação, o nível do mar recuou aproximadamente 130 metros. Com isso, a planície litorânea paranaense e toda a região onde atualmente se encontra a Ilha do Mel ficaram expostas, contribuindo para a transformação da paisagem que conhecemos hoje.";
+        main.appendChild(paragrafo3);
+
+        const subtitulo4 = document.createElement("h2");
+        subtitulo4.textContent = "Preservação Ambiental";
+        main.appendChild(subtitulo4);
+
+        subtitulo4.id = "preservacao";
+
+        const paragrafo4 = document.createElement("p");
+        paragrafo4.textContent = "A Ilha do Mel possui um importante patrimônio natural e apresenta um excelente estado de conservação, resultado de medidas de proteção ambiental adotadas ao longo dos anos. Em 1975, foi tombada pelo Estado do Paraná e registrada no Livro do Tombo Arqueológico, Etnográfico e Paisagístico, reconhecendo sua importância histórica, cultural e ambiental. Atualmente, a ilha possui aproximadamente 2.762 hectares, dos quais cerca de 93% estão protegidos por unidades de conservação: a Estação Ecológica e o Parque Estadual da Ilha do Mel. A Estação Ecológica foi criada em 1982, e essas áreas protegidas abrangem diversos ecossistemas, como restingas, manguezais, praias, morros e remanescentes de Mata Atlântica. Além disso, a ilha está inserida no contexto da Reserva da Biosfera da Mata Atlântica, reforçando sua importância para a conservação da biodiversidade e do patrimônio natural brasileiro.";
+        main.appendChild(paragrafo4);
+
+        // CRIAR UMA LISTA ORDENADA
+        const lista = document.createElement("ol");
+
+        // Primeiro item
+        const item1 = document.createElement("li");
+        item1.innerHTML = "<strong>Praias paradisíacas:</strong> a ilha possui diversas praias de águas claras e paisagens naturais.";
+        lista.appendChild(item1);
+
+        // Segundo item
+        const item2 = document.createElement("li");
+        item2.innerHTML = "<strong>Pontos turísticos:</strong> entre os principais atrativos estão o Farol das Conchas, a Fortaleza de Nossa Senhora dos Prazeres e a Gruta das Encantadas.";
+        lista.appendChild(item2);
+
+        // Terceiro item
+        const item3 = document.createElement("li");
+        item3.innerHTML = "<strong>Natureza preservada:</strong> grande parte do território é protegida por unidades de conservação, ajudando a preservar a fauna e a flora locais.";
+        lista.appendChild(item3);
+
+        // Adicionar a lista ao main
+        main.appendChild(lista);
+
+        // Adicionar imagem
+        const img = document.createElement('img');
+        img.src = 'https://uploads.onecompiler.io/44qrrc5qp/45924akvh/ilha-do-mel-parana-litoral-paranaense-clube-candeias.jpeg'; 
+        img.alt = 'Imagem da Ilha do Mel'; 
+        img.width = 700;
+        main.appendChild(img);
+
+        // MODIFICAR O CSS PELO JAVASCRIPT
+        main.style.maxWidth = "1000px";
+        main.style.margin = "20px auto";
+        main.style.padding = "30px";
+        main.style.backgroundColor = "white";
+        main.style.borderRadius = "15px";
+        main.style.boxSizing = "border-box";
+
+        // Centralizar o título principal
+        titulo.style.textAlign = "center";
+
+        subtitulo1.style.marginBottom = "5px";
+        subtitulo2.style.marginBottom = "5px";
+        subtitulo3.style.marginBottom = "5px";
+        subtitulo4.style.marginBottom = "5px";
+        subtitulo1.style.marginTop = "10px";
+        subtitulo2.style.marginTop = "20px";
+        subtitulo3.style.marginTop = "20px";
+        subtitulo4.style.marginTop = "20px";
+
+        // Alterar a cor dos subtítulos
+        subtitulo1.style.color = "#315B50";
+        subtitulo2.style.color = "#174A68";
+        subtitulo3.style.color = "#174A68";
+        subtitulo4.style.color = "#174A68";
+
+        paragrafo1.style.marginTop = "5px";
+        paragrafo2.style.marginTop = "5px";
+        paragrafo3.style.marginTop = "5px";
+        paragrafo4.style.marginTop = "5px";
+
+        img.style.maxWidth = "100%";
+        img.style.height = "auto";
+        img.style.display = "block";
+        img.style.margin = "20px auto";
+        img.style.borderRadius = "10px";
+
+        lista.style.lineHeight = "1.8";
+        
+        // Alterar cores de fundo
+        document.body.style.backgroundColor = "#F2E6CC";
+        
+        header.style.backgroundColor = "#174A68";
+        header.style.color = "white";
+        header.style.padding = "25px";
+        header.style.textAlign = "center";
+        
+        const nav = document.querySelector("nav");
+        nav.style.backgroundColor = "#8CCFE0";
+        nav.style.padding = "15px";
+        nav.style.textAlign = "center";
+
+        // Personalizar os links do menu
+        const links = document.querySelectorAll("nav a");
+        
+        links.forEach(function(link) {
+        link.style.color = "#174A68";
+        link.style.textDecoration = "none";
+        link.style.fontWeight = "bold";
+        link.style.margin = "0 15px";
+        });
+
+    </script>
+
+</body>
+</html>
